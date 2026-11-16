@@ -1,0 +1,176 @@
+{
+  "updated": "2026-11-15",
+  "base": "https://horapps8.github.io/shopping_list_app_privacy_policy/",
+  "locales": [
+    {
+      "code": "en",
+      "name": "English",
+      "path": "#en"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "path": "#es"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "path": "locales/fr.html"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "path": "locales/de.html"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "path": "locales/it.html"
+    },
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "locales/pt-BR.html"
+    },
+    {
+      "code": "pt-PT",
+      "name": "Português (Portugal)",
+      "path": "locales/pt-PT.html"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Malaysia",
+      "path": "locales/ms.html"
+    },
+    {
+      "code": "da",
+      "name": "Dansk",
+      "path": "locales/da.html"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska",
+      "path": "locales/sv.html"
+    },
+    {
+      "code": "nb",
+      "name": "Norsk bokmål",
+      "path": "locales/nb.html"
+    },
+    {
+      "code": "is",
+      "name": "Íslenska",
+      "path": "locales/is.html"
+    },
+    {
+      "code": "fi",
+      "name": "Suomi",
+      "path": "locales/fi.html"
+    },
+    {
+      "code": "et",
+      "name": "Eesti",
+      "path": "locales/et.html"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "path": "locales/nl.html"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "path": "locales/pl.html"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština",
+      "path": "locales/cs.html"
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina",
+      "path": "locales/sk.html"
+    },
+    {
+      "code": "sl",
+      "name": "Slovenščina",
+      "path": "locales/sl.html"
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski",
+      "path": "locales/hr.html"
+    },
+    {
+      "code": "hu",
+      "name": "Magyar",
+      "path": "locales/hu.html"
+    },
+    {
+      "code": "lt",
+      "name": "Lietuvių",
+      "path": "locales/lt.html"
+    },
+    {
+      "code": "lv",
+      "name": "Latviešu",
+      "path": "locales/lv.html"
+    },
+    {
+      "code": "ro",
+      "name": "Română",
+      "path": "locales/ro.html"
+    },
+    {
+      "code": "ga",
+      "name": "Gaeilge",
+      "path": "locales/ga.html"
+    },
+    {
+      "code": "mt",
+      "name": "Malti",
+      "path": "locales/mt.html"
+    },
+    {
+      "code": "bg",
+      "name": "Български",
+      "path": "locales/bg.html"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά",
+      "path": "locales/el.html"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "path": "locales/id.html"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "path": "locales/fil.html"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "path": "locales/hi.html"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "path": "locales/ja.html"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "path": "locales/ko.html"
+    },
+    {
+      "code": "th",
+      "name": "ไทย",
+      "path": "locales/th.html"
+    }
+  ]
+}

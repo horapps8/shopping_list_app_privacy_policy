@@ -1,0 +1,1339 @@
+{
+  "schemaVersion": 1,
+  "app": "ShopLists",
+  "admobAppId": "ca-app-pub-5515777095295977~8062958196",
+  "selectionAsReportedOn": "2026-11-15",
+  "selectionSource": "Names copied by the account owner from AdMob European regulations settings",
+  "scope": [
+    "EEA",
+    "United Kingdom",
+    "Switzerland"
+  ],
+  "selectionMode": "Automatically include commonly used ad partners",
+  "mediation": "None, as reported by the account owner",
+  "count": 199,
+  "notes": [
+    "A dated snapshot of the reported selection, not a claim that every partner receives every request.",
+    "The automatic selection can change. Inclusion does not imply 199 SDKs are installed.",
+    "Privacy links matched against Google's directory or IAB's Global Vendor List. Processing locations and transfer safeguards are not inferred from company names or addresses.",
+    "Legacy HTTP links were replaced with confirmed HTTPS endpoints or current primary-source notices where available. Avocet's original Google-listed URL remains pending an availability check."
+  ],
+  "partners": [
+    {
+      "name": "Google",
+      "privacyUrl": "https://www.google.com/policies/technologies/partner-sites/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Google"
+    },
+    {
+      "name": "6Sense Insights, Inc",
+      "privacyUrl": "https://6sense.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "6Sense Insights, Inc"
+    },
+    {
+      "name": "A Million Ads Limited",
+      "privacyUrl": "https://www.amillionads.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "A Million Ads Limited"
+    },
+    {
+      "name": "Aarki",
+      "privacyUrl": "https://corp.aarki.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Aarki",
+      "directoryPrivacyUrl": "http://corp.aarki.com/privacy",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Acuityads",
+      "privacyUrl": "https://www.acuityads.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Acuityads"
+    },
+    {
+      "name": "Ad Lightning",
+      "privacyUrl": "https://www.adlightning.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Ad Lightning"
+    },
+    {
+      "name": "Adara Media",
+      "privacyUrl": "https://adara.com/2018/04/10/adara-gdpr-faq/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adara Media"
+    },
+    {
+      "name": "Adelaide Metrics Inc",
+      "privacyUrl": "https://adelaidemetrics.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adelaide Metrics Inc"
+    },
+    {
+      "name": "Adform",
+      "privacyUrl": "https://site.adform.com/uncategorized/product-and-services-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adform"
+    },
+    {
+      "name": "Adikteev",
+      "privacyUrl": "https://www.adikteev.com/eu/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adikteev"
+    },
+    {
+      "name": "Adjust GmbH",
+      "privacyUrl": "https://www.adjust.com/terms/gdpr/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adjust GmbH"
+    },
+    {
+      "name": "Adloox",
+      "privacyUrl": "https://adloox.com/disclaimer",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adloox",
+      "directoryPrivacyUrl": "http://adloox.com/disclaimer",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 308,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "ADMASTER PRIVATE LIMITED",
+      "privacyUrl": "https://www.admaster.cc/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "ADMASTER PRIVATE LIMITED"
+    },
+    {
+      "name": "AdMaxim",
+      "privacyUrl": "https://www.admaxim.com/admaxim-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AdMaxim",
+      "directoryPrivacyUrl": "http://www.admaxim.com/admaxim-privacy-policy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Adnami ApS",
+      "privacyUrl": "https://adnami.io/privacy-policy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adnami ApS"
+    },
+    {
+      "name": "Adobe Advertising Cloud",
+      "privacyUrl": "https://www.adobe.com/privacy/general-data-protection-regulation.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adobe Advertising Cloud"
+    },
+    {
+      "name": "Adstra",
+      "privacyUrl": "https://www.alc.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adstra"
+    },
+    {
+      "name": "AdTheorent, Inc.",
+      "privacyUrl": "https://adtheorent.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AdTheorent, Inc."
+    },
+    {
+      "name": "AdTiming",
+      "privacyUrl": "https://www.adtiming.com/privacy-policy.php",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AdTiming"
+    },
+    {
+      "name": "Adventori",
+      "privacyUrl": "https://www.adventori.com/fr/avec-nous/mentions-legales/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Adventori"
+    },
+    {
+      "name": "Akamai",
+      "privacyUrl": "https://www.akamai.com/compliance/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Akamai",
+      "directoryPrivacyUrl": "http://www.akamai.com/compliance/privacy",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 403,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Amazon",
+      "privacyUrl": "https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201909010",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Amazon"
+    },
+    {
+      "name": "Amobee",
+      "privacyUrl": "https://www.amobee.com/trust/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Amobee"
+    },
+    {
+      "name": "Amplified Intelligence",
+      "privacyUrl": "https://www.amplifiedintelligence.com.au/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Amplified Intelligence"
+    },
+    {
+      "name": "Appier",
+      "privacyUrl": "https://www.appier.com/privacy_policy/latest/privacy_policy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Appier"
+    },
+    {
+      "name": "AppLovin Corp.",
+      "privacyUrl": "https://www.applovin.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AppLovin Corp."
+    },
+    {
+      "name": "AppNexus (Xandr) Inc",
+      "privacyUrl": "https://www.microsoft.com/en-us/privacy/privacystatement",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AppNexus (Xandr) Inc"
+    },
+    {
+      "name": "AppsFlyer",
+      "privacyUrl": "https://www.appsflyer.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AppsFlyer"
+    },
+    {
+      "name": "Arpeely",
+      "privacyUrl": "https://arpeely.com/yourprivacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Arpeely"
+    },
+    {
+      "name": "Artsai",
+      "privacyUrl": "https://artsai.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Artsai"
+    },
+    {
+      "name": "Aryel s.r.l.",
+      "privacyUrl": "https://aryel.io/wp-content/uploads/2023/09/AryelSrl_PrivacyPolicy_202309.pdf",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Aryel s.r.l."
+    },
+    {
+      "name": "AudienceProject",
+      "privacyUrl": "https://privacy.audienceproject.com/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "AudienceProject"
+    },
+    {
+      "name": "Audion",
+      "privacyUrl": "https://www.audion.fm/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Audion"
+    },
+    {
+      "name": "Avocet",
+      "privacyUrl": "http://avocet.io/privacy-portal",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Avocet",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "status": "HTTPS endpoint could not be verified; original Google-listed link retained"
+      }
+    },
+    {
+      "name": "Bannerflow",
+      "privacyUrl": "https://www.bannerflow.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bannerflow"
+    },
+    {
+      "name": "Barometric",
+      "privacyUrl": "https://barometric.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Barometric"
+    },
+    {
+      "name": "Basis Global Technologies, LLC",
+      "privacyUrl": "https://privacy.basis.com/",
+      "additionalPrivacyUrls": [],
+      "sourceUrl": "https://vendor-list.consensu.org/v3/vendor-list.json",
+      "directoryName": "Basis Global Technologies, Inc.",
+      "iabVendorId": 156
+    },
+    {
+      "name": "Beeswax",
+      "privacyUrl": "https://www.beeswax.com/privacy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Beeswax"
+    },
+    {
+      "name": "Bidease",
+      "privacyUrl": "https://bidease.com/terms-of-use",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bidease"
+    },
+    {
+      "name": "Bidmachine",
+      "privacyUrl": "https://bidmachine.io/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bidmachine"
+    },
+    {
+      "name": "Bidtheatre",
+      "privacyUrl": "https://www.bidtheatre.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bidtheatre"
+    },
+    {
+      "name": "BIGOAds",
+      "privacyUrl": "https://www.adsbigo.com/privacy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "BIGOAds"
+    },
+    {
+      "name": "Bilendi",
+      "privacyUrl": "https://www.maximiles.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bilendi"
+    },
+    {
+      "name": "Bizible",
+      "privacyUrl": "https://www.bizible.com/gdpr",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bizible"
+    },
+    {
+      "name": "Blismedia",
+      "privacyUrl": "https://blis.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Blismedia"
+    },
+    {
+      "name": "Blue",
+      "privacyUrl": "https://getblue.io/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Blue"
+    },
+    {
+      "name": "Bombora",
+      "privacyUrl": "https://bombora.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Bombora",
+      "directoryPrivacyUrl": "http://bombora.com/privacy",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 403,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Brand Metrics",
+      "privacyUrl": "https://collector.brandmetrics.com/brandmetrics_privacypolicy.pdf",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Brand Metrics"
+    },
+    {
+      "name": "C3 Metrics",
+      "privacyUrl": "https://www.c3metrics.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "C3 Metrics"
+    },
+    {
+      "name": "Celtra",
+      "privacyUrl": "https://www.celtra.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Celtra"
+    },
+    {
+      "name": "clean.io",
+      "privacyUrl": "https://clean.io/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "clean.io"
+    },
+    {
+      "name": "Clinch",
+      "privacyUrl": "https://clinch.co/pages/privacy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Clinch"
+    },
+    {
+      "name": "Clipcentric, Inc.",
+      "privacyUrl": "https://clipcentric.com/privacy.bhtml",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Clipcentric, Inc."
+    },
+    {
+      "name": "Cloudflare",
+      "privacyUrl": "https://www.cloudflare.com/security-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Cloudflare"
+    },
+    {
+      "name": "Commanders Act",
+      "privacyUrl": "https://www.commandersact.com/en/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Commanders Act"
+    },
+    {
+      "name": "comScore",
+      "privacyUrl": "https://www.comscore.com/About-comScore/Privacy-Policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "comScore"
+    },
+    {
+      "name": "Connected-Stories",
+      "privacyUrl": "https://www.connected-stories.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Connected-Stories"
+    },
+    {
+      "name": "Constant Contact",
+      "privacyUrl": "https://www.constantcontact.com/legal/privacy-statement",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Constant Contact"
+    },
+    {
+      "name": "CONTXTFUL",
+      "privacyUrl": "https://www.contxtful.com/Privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "CONTXTFUL"
+    },
+    {
+      "name": "Crimtan",
+      "privacyUrl": "https://crimtan.com/privacy-ctl/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Crimtan"
+    },
+    {
+      "name": "Criteo",
+      "privacyUrl": "https://www.criteo.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Criteo"
+    },
+    {
+      "name": "CyberAgent",
+      "privacyUrl": "https://privacy-policy.cyberagent.ai/index-en.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "CyberAgent"
+    },
+    {
+      "name": "DeepIntent",
+      "privacyUrl": "https://www.deepintent.com/platformprivacypolicy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "DeepIntent"
+    },
+    {
+      "name": "DISQO",
+      "privacyUrl": "https://www.disqo.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "DISQO"
+    },
+    {
+      "name": "DoubleVerify",
+      "privacyUrl": "https://www.doubleverify.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "DoubleVerify"
+    },
+    {
+      "name": "DT Exchange (Fyber Monetization)",
+      "privacyUrl": "https://www.digitalturbine.com/legal/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "DT Exchange (Fyber Monetization)"
+    },
+    {
+      "name": "Dynata",
+      "privacyUrl": "https://www.opinionoutpost.co.uk/en-gb/policies/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Dynata"
+    },
+    {
+      "name": "Epsilon",
+      "privacyUrl": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Epsilon"
+    },
+    {
+      "name": "Equativ",
+      "privacyUrl": "https://privacy.equativ.com/end-users-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Equativ"
+    },
+    {
+      "name": "Eulerian Technologies",
+      "privacyUrl": "https://www.eulerian.com/en/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Eulerian Technologies"
+    },
+    {
+      "name": "Evidon",
+      "privacyUrl": "https://www.crownpeak.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Evidon"
+    },
+    {
+      "name": "Exactag",
+      "privacyUrl": "https://www.exactag.com/en/data-privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Exactag"
+    },
+    {
+      "name": "Exponential",
+      "privacyUrl": "https://www.vdx.tv/policies/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Exponential",
+      "directoryPrivacyUrl": "http://exponential.com/privacy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Extreme Reach",
+      "privacyUrl": "https://extremereach.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Extreme Reach"
+    },
+    {
+      "name": "First-id",
+      "privacyUrl": "https://www.first-id.fr/legale/cookie-policy/",
+      "additionalPrivacyUrls": [],
+      "sourceUrl": "https://vendor-list.consensu.org/v3/vendor-list.json",
+      "directoryName": "First-id",
+      "iabVendorId": 1178
+    },
+    {
+      "name": "Gamesight",
+      "privacyUrl": "https://console.gamesight.io/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Gamesight"
+    },
+    {
+      "name": "Gemius",
+      "privacyUrl": "https://gemius.com/privacy-policy/cookie-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Gemius"
+    },
+    {
+      "name": "GfK",
+      "privacyUrl": "https://sensic.net/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "GfK"
+    },
+    {
+      "name": "GO.PL",
+      "privacyUrl": "https://go.pl/polityka-bezpieczenstwa-danych-osobowych/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "GO.PL"
+    },
+    {
+      "name": "GroovinAds",
+      "privacyUrl": "https://www.groovinads.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "GroovinAds"
+    },
+    {
+      "name": "GroupM",
+      "privacyUrl": "https://www.greenhousegroup.com/nl/privacy-statement",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "GroupM"
+    },
+    {
+      "name": "Happydemics",
+      "privacyUrl": "https://happydemics.com/en/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Happydemics"
+    },
+    {
+      "name": "HUMAN SECURITY, INC.",
+      "privacyUrl": "https://www.humansecurity.com/privacy-policy/",
+      "additionalPrivacyUrls": [],
+      "sourceUrl": "https://vendor-list.consensu.org/v3/vendor-list.json",
+      "directoryName": "HUMAN",
+      "iabVendorId": 431
+    },
+    {
+      "name": "Improve Digital",
+      "privacyUrl": "https://improvedigital.com/platform-privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Improve Digital"
+    },
+    {
+      "name": "Index Exchange",
+      "privacyUrl": "https://www.indexexchange.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Index Exchange",
+      "directoryPrivacyUrl": "http://www.indexexchange.com/privacy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "InMobi",
+      "privacyUrl": "https://www.inmobi.com/privacy-policy-for-eea",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "InMobi"
+    },
+    {
+      "name": "Innovid",
+      "privacyUrl": "https://www.flashtalking.com/privacypolicy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Innovid"
+    },
+    {
+      "name": "Intango Ltd.",
+      "privacyUrl": "https://ouna.ai/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Intango Ltd."
+    },
+    {
+      "name": "Integral Ad Science",
+      "privacyUrl": "https://integralads.com/ias-privacy-data-management/policies/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Integral Ad Science",
+      "directoryPrivacyUrl": "http://www.integralads.com/privacy-policy",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "IPONWEB",
+      "privacyUrl": "https://www.bidswitch.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "IPONWEB",
+      "directoryPrivacyUrl": "http://www.bidswitch.com/privacy-policy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 403,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "IQM",
+      "privacyUrl": "https://iqm.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "IQM"
+    },
+    {
+      "name": "ironSource Mobile",
+      "privacyUrl": "https://developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "ironSource Mobile"
+    },
+    {
+      "name": "Jampp",
+      "privacyUrl": "https://www.jampp.com/privacy-policy-terms-and-conditions",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Jampp"
+    },
+    {
+      "name": "Jivox",
+      "privacyUrl": "https://www.jivox.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Jivox",
+      "directoryPrivacyUrl": "http://www.jivox.com/privacy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 403,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Kantar",
+      "privacyUrl": "https://www.kantar.com/Cookies-Policies",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Kantar"
+    },
+    {
+      "name": "Kayzen",
+      "privacyUrl": "https://kayzen.io/data-privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Kayzen"
+    },
+    {
+      "name": "Kobler",
+      "privacyUrl": "https://kobler.no/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Kobler"
+    },
+    {
+      "name": "LeadsRx",
+      "privacyUrl": "https://leadsrx.com/gdpr",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "LeadsRx"
+    },
+    {
+      "name": "Liftoff",
+      "privacyUrl": "https://liftoff.io/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Liftoff"
+    },
+    {
+      "name": "LinkedIn",
+      "privacyUrl": "https://www.linkedin.com/legal/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "LinkedIn"
+    },
+    {
+      "name": "LiveRamp",
+      "privacyUrl": "https://liveramp.com/service-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "LiveRamp"
+    },
+    {
+      "name": "Localsensor",
+      "privacyUrl": "https://www.localsensor.com/privacy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Localsensor"
+    },
+    {
+      "name": "Lotame",
+      "privacyUrl": "https://www.lotame.com/about-lotame/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Lotame"
+    },
+    {
+      "name": "Lucid",
+      "privacyUrl": "https://luc.id/gdpr",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Lucid"
+    },
+    {
+      "name": "Magnite",
+      "privacyUrl": "https://www.magnite.com/legal/advertising-platform-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Magnite"
+    },
+    {
+      "name": "MarketCast LLC",
+      "privacyUrl": "https://marketcast.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "MarketCast LLC"
+    },
+    {
+      "name": "Marketing Science Consulting Group, Inc.",
+      "privacyUrl": "https://fouanalytics.com/privacy",
+      "sourceUrl": "https://vendor-list.consensu.org/v3/vendor-list.json",
+      "directoryName": "Marketing Science Consulting Group, lnc.",
+      "directoryPrivacyUrl": "http://mktsci.com/privacy_policy.htm",
+      "iabVendorId": 1395
+    },
+    {
+      "name": "Media Force",
+      "privacyUrl": "https://mediaforce.com/privacy.php",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Media Force"
+    },
+    {
+      "name": "Media.net",
+      "privacyUrl": "https://www.media.net/en/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Media.net"
+    },
+    {
+      "name": "MediaGo",
+      "privacyUrl": "https://www.mediago.io/policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "MediaGo"
+    },
+    {
+      "name": "Mediarithmics",
+      "privacyUrl": "https://www.mediarithmics.com/en/data-privacy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Mediarithmics"
+    },
+    {
+      "name": "mediasmart",
+      "privacyUrl": "https://mediasmart.io/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "mediasmart"
+    },
+    {
+      "name": "Mercado Livre",
+      "privacyUrl": "https://www.mercadolibre.com.ar/privacidad/resumen",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Mercado Livre"
+    },
+    {
+      "name": "Meta",
+      "privacyUrl": "https://www.facebook.com/about/privacy/update",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Meta"
+    },
+    {
+      "name": "MicroAd",
+      "privacyUrl": "https://www.microad.co.jp/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "MicroAd"
+    },
+    {
+      "name": "MOBSUCCESS",
+      "privacyUrl": "https://www.mobsuccess.com/en/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "MOBSUCCESS"
+    },
+    {
+      "name": "Mobvista/Mintegral",
+      "privacyUrl": "https://www.mintegral.com/en/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Mobvista/Mintegral"
+    },
+    {
+      "name": "Moloco Ads",
+      "privacyUrl": "https://www.moloco.com/advertising-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Moloco Ads"
+    },
+    {
+      "name": "Nativo, Inc.",
+      "privacyUrl": "https://www.nativo.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Nativo, Inc."
+    },
+    {
+      "name": "Neural.ONE",
+      "privacyUrl": "https://web.neural.one/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Neural.ONE"
+    },
+    {
+      "name": "Neustar",
+      "privacyUrl": "https://www.home.neustar/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Neustar"
+    },
+    {
+      "name": "NextRoll, Inc.",
+      "privacyUrl": "https://www.nextroll.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "NextRoll, Inc."
+    },
+    {
+      "name": "Nielsen",
+      "privacyUrl": "https://www.nielsen.com/us/en/legal/privacy-statement/digital-measurement/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Nielsen"
+    },
+    {
+      "name": "NinthDecimal",
+      "privacyUrl": "https://www.ninthdecimal.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "NinthDecimal"
+    },
+    {
+      "name": "Ogury Ltd",
+      "privacyUrl": "https://privacy.ogury.com/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Ogury Ltd"
+    },
+    {
+      "name": "On Device Research",
+      "privacyUrl": "https://ondeviceresearch.com/privacyPolicy?__hstc=18682086.bbfc177521fd5d31dab1d0445f7c88e0.1755110295521.1755110295521.1755110295521.1&__hssc=18682086.2.1755110295521&__hsfp=3233162138",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "On Device Research"
+    },
+    {
+      "name": "OneTag",
+      "privacyUrl": "https://www.onetag.net/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "OneTag"
+    },
+    {
+      "name": "OpenX Technologies",
+      "privacyUrl": "https://www.openx.com/legal/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "OpenX Technologies"
+    },
+    {
+      "name": "Opera Software Ireland Ltd",
+      "privacyUrl": "https://legal.opera.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Opera Software Ireland Ltd"
+    },
+    {
+      "name": "Optimize LCC D.B.A Genius Monkey",
+      "privacyUrl": "https://geniusmonkey.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Optimize LCC D.B.A Genius Monkey"
+    },
+    {
+      "name": "Oracle Data Cloud",
+      "privacyUrl": "https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Oracle Data Cloud"
+    },
+    {
+      "name": "OTTO",
+      "privacyUrl": "https://www.otto.de/shoppages/service/datenschutz",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "OTTO"
+    },
+    {
+      "name": "Outbrain Inc.",
+      "privacyUrl": "https://www.outbrain.com/legal/amplify-terms#privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Outbrain Inc."
+    },
+    {
+      "name": "Pangle DSP",
+      "privacyUrl": "https://www.pangleglobal.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Pangle DSP"
+    },
+    {
+      "name": "Peer39",
+      "privacyUrl": "https://www.peer39.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Peer39"
+    },
+    {
+      "name": "PERMODO",
+      "privacyUrl": "https://permodo.com/de/privacy.html",
+      "sourceUrl": "https://vendor-list.consensu.org/v3/vendor-list.json",
+      "directoryName": "PERMODO",
+      "directoryPrivacyUrl": "http://permodo.com/de/privacy.html",
+      "iabVendorId": 139
+    },
+    {
+      "name": "Pixalate",
+      "privacyUrl": "https://www.pixalate.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Pixalate",
+      "directoryPrivacyUrl": "http://www.pixalate.com/privacypolicy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Placed",
+      "privacyUrl": "https://foursquare.com/legal/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Placed"
+    },
+    {
+      "name": "PlatformOne",
+      "privacyUrl": "https://www.platform-one.co.jp/policy/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "PlatformOne"
+    },
+    {
+      "name": "PLAYGROUND XYZ",
+      "privacyUrl": "https://playground.xyz/privacy/privacy-policy.pdf",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "PLAYGROUND XYZ"
+    },
+    {
+      "name": "Polar",
+      "privacyUrl": "https://privacy.polar.me/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Polar"
+    },
+    {
+      "name": "Preciso",
+      "privacyUrl": "https://preciso.net/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Preciso"
+    },
+    {
+      "name": "Protected Media",
+      "privacyUrl": "https://www.protected.media/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Protected Media",
+      "directoryPrivacyUrl": "http://www.protected.media/privacy-policy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Publicis Media",
+      "privacyUrl": "https://www.publicismedia.de/datenschutz/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Publicis Media"
+    },
+    {
+      "name": "PubMatic",
+      "privacyUrl": "https://pubmatic.com/legal/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "PubMatic"
+    },
+    {
+      "name": "PulsePoint",
+      "privacyUrl": "https://www.pulsepoint.com/legal/gdpr",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "PulsePoint"
+    },
+    {
+      "name": "Quantcast",
+      "privacyUrl": "https://www.quantcast.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Quantcast"
+    },
+    {
+      "name": "Read Peak",
+      "privacyUrl": "https://www.readpeak.com/terms/readpeak-privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Read Peak"
+    },
+    {
+      "name": "Rockerbox",
+      "privacyUrl": "https://www.rockerbox.com/privacy-shield",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Rockerbox"
+    },
+    {
+      "name": "Roivenue",
+      "privacyUrl": "https://roivenue.com/dataprocessingagreement/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Roivenue"
+    },
+    {
+      "name": "Roku Advertising Services",
+      "privacyUrl": "https://docs.roku.com/published/userprivacypolicy/en/gb",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Roku Advertising Services"
+    },
+    {
+      "name": "RTB House",
+      "privacyUrl": "https://www.rtbhouse.com/privacy-center/services-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "RTB House"
+    },
+    {
+      "name": "Salesforce DMP",
+      "privacyUrl": "https://www.salesforce.com/company/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Salesforce DMP"
+    },
+    {
+      "name": "Samba TV",
+      "privacyUrl": "https://samba.tv/legal/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Samba TV"
+    },
+    {
+      "name": "Seedtag",
+      "privacyUrl": "https://www.seedtag.com/cookies-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Seedtag"
+    },
+    {
+      "name": "Seenthis",
+      "privacyUrl": "https://seenthis.co/privacypolicy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Seenthis"
+    },
+    {
+      "name": "Sharethrough, Inc.",
+      "privacyUrl": "https://www.sharethrough.com/privacy-center/consumer-privacy-notice",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Sharethrough, Inc."
+    },
+    {
+      "name": "Simpli.fi",
+      "privacyUrl": "https://simpli.fi/simpli-fi-services-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Simpli.fi"
+    },
+    {
+      "name": "Smaato",
+      "privacyUrl": "https://www.smaato.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Smaato"
+    },
+    {
+      "name": "Smadex",
+      "privacyUrl": "https://smadex.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Smadex"
+    },
+    {
+      "name": "Smart Analytics SL",
+      "privacyUrl": "https://www.smartmeanalytics.com/static/docs/Politica_privacidad_Smartmeanalytics.pdf",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Smart Analytics SL"
+    },
+    {
+      "name": "Smartology",
+      "privacyUrl": "https://www.smartology.net/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Smartology"
+    },
+    {
+      "name": "SMN Corporation",
+      "privacyUrl": "https://www.so-netmedia.jp/cookie/index.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "SMN Corporation",
+      "directoryPrivacyUrl": "http://www.so-netmedia.jp/cookie/index.html",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Sojern",
+      "privacyUrl": "https://www.sojern.com/privacy/product-privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Sojern"
+    },
+    {
+      "name": "Somplo",
+      "privacyUrl": "https://somplo.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Somplo",
+      "directoryPrivacyUrl": "http://somplo.com/privacy-policy/",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Sonobi, Inc",
+      "privacyUrl": "https://sonobi.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Sonobi, Inc"
+    },
+    {
+      "name": "Sovrn",
+      "privacyUrl": "https://www.sovrn.com/privacy-policy/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Sovrn"
+    },
+    {
+      "name": "Sportradar",
+      "privacyUrl": "https://www.sportradar.com/about-us/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Sportradar"
+    },
+    {
+      "name": "StackAdapt",
+      "privacyUrl": "https://www.stackadapt.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "StackAdapt"
+    },
+    {
+      "name": "Streamwise s.r.l",
+      "privacyUrl": "https://cdn.streamwise.it/streamwise/EN-Privacy-e-Cookie-policy-Streamwise-services.pdf",
+      "additionalPrivacyUrls": [
+        "https://www.streamwise.it/privacy-policy"
+      ],
+      "sourceUrl": "https://vendor-list.consensu.org/v3/vendor-list.json",
+      "directoryName": "Streamwise srl",
+      "iabVendorId": 450
+    },
+    {
+      "name": "Supership",
+      "privacyUrl": "https://supership.jp/optout/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Supership"
+    },
+    {
+      "name": "TabMo",
+      "privacyUrl": "https://improvedigital.com/platform-privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TabMo"
+    },
+    {
+      "name": "Tangoo",
+      "privacyUrl": "https://www.tangoomedia.com/services_privacypolicy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Tangoo"
+    },
+    {
+      "name": "Teads",
+      "privacyUrl": "https://teads.tv/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Teads"
+    },
+    {
+      "name": "TEEMO",
+      "privacyUrl": "https://teemo.co/fr/confidentialite/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TEEMO"
+    },
+    {
+      "name": "TemuDSP",
+      "privacyUrl": "https://www.temu.com/privacy-and-cookie-policy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TemuDSP"
+    },
+    {
+      "name": "The Trade Desk",
+      "privacyUrl": "https://www.thetradedesk.com/general/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "The Trade Desk"
+    },
+    {
+      "name": "Throtle",
+      "privacyUrl": "https://throtle.io/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Throtle"
+    },
+    {
+      "name": "travel audience – An Amadeus Company",
+      "privacyUrl": "https://www.amadeus-hospitality.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "travel audience – AnAmadeus Company"
+    },
+    {
+      "name": "TripleLift",
+      "privacyUrl": "https://triplelift.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TripleLift"
+    },
+    {
+      "name": "TruEffect",
+      "privacyUrl": "https://trueffect.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TruEffect"
+    },
+    {
+      "name": "TrustArc",
+      "privacyUrl": "https://www.trustarc.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TrustArc"
+    },
+    {
+      "name": "Tuky Data",
+      "privacyUrl": "https://tuky.net/privacy.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Tuky Data"
+    },
+    {
+      "name": "TVSquared",
+      "privacyUrl": "https://tvsquared.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TVSquared"
+    },
+    {
+      "name": "TypeA Holdings",
+      "privacyUrl": "https://risecodes.com/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "TypeA Holdings"
+    },
+    {
+      "name": "UNICORN",
+      "privacyUrl": "https://uncn.jp/cup?lan=en",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "UNICORN"
+    },
+    {
+      "name": "Unity Ads",
+      "privacyUrl": "https://unity.com/legal/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Unity Ads"
+    },
+    {
+      "name": "UnrulyX",
+      "privacyUrl": "https://nexxen.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "UnrulyX"
+    },
+    {
+      "name": "Upwave",
+      "privacyUrl": "https://www.upwave.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Upwave"
+    },
+    {
+      "name": "Verve Group",
+      "privacyUrl": "https://pubnative.net/privacy-notice",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Verve Group"
+    },
+    {
+      "name": "Virtual Minds",
+      "privacyUrl": "https://virtualminds.de/datenschutz/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Virtual Minds"
+    },
+    {
+      "name": "Weborama",
+      "privacyUrl": "https://weborama.com/en/privacy-2/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Weborama"
+    },
+    {
+      "name": "xpln.ai",
+      "privacyUrl": "https://xpln.ai/privacy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "xpln.ai"
+    },
+    {
+      "name": "Yahoo",
+      "privacyUrl": "https://legal.yahoo.com/ie/en/yahoo/privacy/index.html",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Yahoo"
+    },
+    {
+      "name": "Yahoo! Japan",
+      "privacyUrl": "https://www.lycorp.co.jp/ja/company/privacypolicy/",
+      "sourceUrl": "https://www.lycorp.co.jp/news/archive/Y/en/en20230901_A.pdf",
+      "directoryName": "Yahoo! JAPAN — LY Corporation privacy policy",
+      "directoryPrivacyUrl": "http://docs.yahoo.co.jp/docs/info/terms/chapter1.html"
+    },
+    {
+      "name": "Yango",
+      "privacyUrl": "https://yandex.ru/legal/confidential/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Yango"
+    },
+    {
+      "name": "YieldMo",
+      "privacyUrl": "https://www.yieldmo.com/privacy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "YieldMo"
+    },
+    {
+      "name": "YouAppi",
+      "privacyUrl": "https://youappi.com/privacy-policy",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "YouAppi",
+      "directoryPrivacyUrl": "http://youappi.com/privacy-policy",
+      "linkCheck": {
+        "date": "2026-11-15",
+        "httpStatus": 200,
+        "method": "HTTPS endpoint check; not a legal review of content"
+      }
+    },
+    {
+      "name": "Zeta Global",
+      "privacyUrl": "https://zetaglobal.com/privacy-policy/",
+      "sourceUrl": "https://support.google.com/admob/answer/9012903?hl=en",
+      "directoryName": "Zeta Global"
+    }
+  ],
+  "googleRelationship": {
+    "confirmedOn": "2026-11-15",
+    "publisherContractingEntity": "Google Ireland Ltd.",
+    "evidence": "AdSense terms supplied by the account owner, sections 1 and 10",
+    "dataProtectionTerms": "https://business.safety.google/adscontrollerterms/",
+    "relationship": "Independent controllers for covered Controller Personal Data, subject to the terms and service-specific exceptions",
+    "endControllersUnderAppendix1A": {
+      "EEA_and_Switzerland": "Google Ireland Limited",
+      "United_Kingdom": "Google LLC"
+    },
+    "transferInformation": "https://business.safety.google/adsdatatransfers/",
+    "limitations": "Contracting identity and end-controller identity are not a complete list of processing or storage destinations. These terms do not establish safeguards for every other selected partner."
+  }
+}
